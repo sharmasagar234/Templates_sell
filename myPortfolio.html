@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Sharma | Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span style="color: var(--primary-color);">Sagar</span> Sharma<br>
+            <span style="font-size:11px; font-weight: normal; color: #aaa;">Web Developer</span>
+        </div>
+
+        <nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button type="button" class="cvbtn" onclick="window.location.href='resume.pdf'">Download CV</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-text">
+            <p style="color:var(--primary-color); font-weight: bold;">Hello I'm</p>
+            <h1>Sagar Sharma</h1>
+            <h3>I am a <span id="typing"></span></h3>
+            <p>I am a passionate web developer with experience in creating high-performance, responsive websites that
+                look great on any device.</p>
+            <div class="btn-group">
+                <a href="#projects"><button class="viewbtn">View My Work</button></a>
+                <a href="#contact"><button class="contactbtn">Contact Me</button></a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <div class="glow"></div>
+            <img src="myimg.png" class="profile" alt="Sagar Sharma Profile">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h4 style="text-align: center; color: var(--primary-color); text-transform: uppercase; letter-spacing: 2px;">
+            About Me</h4>
+        <div class="about-container">
+            <div class="about-img">
+                <img src="aboutme.png" alt="Sagar Sharma">
+            </div>
+            <div class="about-text">
+                <h2>I'm a Web Developer Based in <span style="color: var(--primary-color);">India</span></h2>
+                <p>
+                    I focus on writing clean, elegant, and efficient code. With a strong foundation in frontend
+                    technologies and data analytics, I bridge the gap between complex data and user-friendly interfaces.
+
+                    <!-- Hidden Content -->
+                    <span id="dots">...</span>
+                    <span id="more-content" style="display: none;">
+                        Beyond standard web development, I enjoy working with Python for data processing and automating
+                        workflows. <br>
+                        My goal is to build scalable applications that solve real-world problems through AI integration
+                        and robust backend architecture.
+
+                        <br><br>
+                        My technical toolkit includes <strong>Python, PHP, and JavaScript</strong>, which I use to build
+                        everything from dynamic e-commerce platforms to custom API integrations. I have a particular
+                        interest in <strong>Full-Stack Development</strong>, having designed and deployed complete web
+                        applications featuring secure database management and integrated payment gateways.
+                        <br><br>
+                        Beyond typical web development, I am passionate about <strong>Workflow Automation</strong>. I
+                        enjoy using tools like Docker and n8n to streamline business processes and deploy AI-driven
+                        "digital employees" that enhance productivity.
+                        <br><br>
+                        With an additional background in <strong>Data Analytics</strong>, I don't just build interfaces;
+                        I ensure they are backed by clean data logic. I am constantly exploring new ways to integrate
+                        AI—like building personal assistants or specialized agents—to create more intuitive and powerful
+                        web experiences.
+                    </span>
+                </p>
+
+
+                <button onclick="toggleAbout()" id="readMoreBtn" class="readmore" style="margin-top: 20px;">Read
+                    More</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-column">
+                <h3><i class="fas fa-code"></i> Web Dev</h3>
+                <ul>
+                    <li>HTML5 / CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>Responsive Design</li>
+                    <li>Bootstrap / Tailwind</li>
+                </ul>
+            </div>
+            <div class="skill-column">
+                <h3><i class="fab fa-python"></i> Python</h3>
+                <ul>
+                    <li>Core Python</li>
+                    <li>OOP Concepts</li>
+                    <li>Web Scraping</li>
+                </ul>
+            </div>
+            <div class="skill-column">
+                <h3><i class="fas fa-chart-bar"></i> Analytics</h3>
+                <ul>
+                    <li>SQL Databases</li>
+                    <li>Power BI</li>
+                    <li>Excel Magic</li>
+                </ul>
+            </div>
+            <div class="skill-column">
+                <h3><i class="fas fa-tools"></i> Libraries</h3>
+                <ul>
+                    <li>NumPy</li>
+                    <li>Pandas</li>
+                    <li>Matplotlib</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Work</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <img src="myportfolio.png" alt="Portfolio">
+                <div class="project-info">
+                    <h4>Personal Portfolio</h4>
+                    <p>Clean and modern personal site.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="ebookstore.jpeg" alt="E-commerce">
+                <div class="project-info">
+                    <h4>E-Commerce App</h4>
+                    <p>React-based shopping experience.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="news.png" alt="News Blog">
+                <div class="project-info">
+                    <h4>News Portal</h4>
+                    <p>Dynamic UI for news delivery.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="goutomweb.png" alt="News Blog">
+                <div class="project-info">
+                    <h4>Portfolio Website</h4>
+                    <p>Dynamic UI Portfolio Website</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 style="font-size: 2.5rem;">Let's <span style="color: var(--primary-color);">Work Together</span>
+                </h2>
+                <p>Have a project in mind? Reach out and let's build something amazing.</p>
+                <div style="margin-top: 30px;">
+                    <p><i class="fas fa-envelope"></i> sharmasagarkishan4692@email.com</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-map-marker-alt"></i> India</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+    <script>
+        function toggleAbout() {
+            var dots = document.getElementById("dots");
+            var moreText = document.getElementById("more-content");
+            var btnText = document.getElementById("readMoreBtn");
+
+            if (dots.style.display === "none") {
+                // Collapse the text
+                dots.style.display = "inline";
+                btnText.innerHTML = "Read More";
+                moreText.style.display = "none";
+            } else {
+                // Expand the text
+                dots.style.display = "none";
+                btnText.innerHTML = "Read Less";
+                moreText.style.display = "inline";
+            }
+        }
+        const words = ["Web Developer", "Python Developer", "Data Analyst", "AI Enthusiast"];
+let i = 0;
+
+setInterval(() => {
+    document.getElementById("typing").textContent = words[i];
+    i = (i + 1) % words.length;
+}, 2000);
+    </script>
+
+</body>
+
+</html>
